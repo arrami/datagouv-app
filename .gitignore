@@ -1,0 +1,29 @@
+# Environnement virtuel
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Données temporaires
+downloads_data_gouv/
+*.csv
+downloads/
+
+# Secrets
+.env
+*.key
